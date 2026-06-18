@@ -1,0 +1,4 @@
+pycaw==20240210
+psutil
+ttkbootstrap
+pywin32
